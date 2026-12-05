@@ -193,7 +193,9 @@ more seeds fit 04:00–09:00 than are configured it prints
 `⚑ seeds: ~N fit 04:00–09:00 … go back up: seeds N, absPts M`. Take them, and
 move `absPts` with them. That is how 30 became 40 and 40 became 64. It also
 flags a sweep that overruns the night (`⚑ seeds: only ~N fit`), and the count
-comes down the same way: that is how 64 became 55. At the 2026-11-02 rate 55
+comes down the same way: that is how 64 became 55. When the seed line ends
+`the night was busy, so the estimate reads low`, leave `seeds` and `absPts`
+unchanged and tell the owner. At the 2026-11-02 rate 55
 seeds fills the window, so a busy night will overrun, which loses nothing: the
 sweep just ends late. Contention during the sweep only makes the estimate low. The no-change
 short-circuit compares seed counts, so the first night after a change always
